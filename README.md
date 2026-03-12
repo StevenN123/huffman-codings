@@ -3,7 +3,7 @@ A comprehensive implementation of Huffman Coding, a lossless data compression al
 
 ##  Problem Description
 
-Given a set of characters and their frequencies, generate **optimal prefix-free binary codes** to minimize the total number of bits needed for encoding. Huffman coding ensures that more frequent characters get shorter codes, resulting in optimal compression.
+Given a set of characters and their frequencies, generate **optimal prefix binary codes** to minimize the total number of bits needed for encoding. Huffman coding ensures that more frequent characters get shorter codes, resulting in optimal compression.
 
 
 ### Example: "hello world"
