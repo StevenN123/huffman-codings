@@ -6,7 +6,7 @@ def huffman_coding(text):
         text: Input string to compress
     
     Returns:
-        tuple: (encoded_text, codes_dict, tree_root)
+        tuple (row): (encoded_text, codes_dict, tree_root)
     """
     # Step 1: Count frequency of each character
     frequency = Counter(text)
@@ -38,7 +38,7 @@ def huffman_coding(text):
         heapq.heappush(heap, merged)
         merge_step += 1
     
-    # Step 4: Generate Huffman codes by traversing the tree
+    # Step 4: Generate Huffman codes by cross or tranverse the tree
     codes = {}
     
     def generate_codes(node, code=""):
@@ -58,7 +58,7 @@ def huffman_coding(text):
             print(f"  Code for {display_char}: {code}")
             return
         
-        # Recursively traverse left (add '0') and right (add '1')
+        # Repeatedly traverse left (add '0') and right (add '1')
         generate_codes(node.left, code + "0")
         generate_codes(node.right, code + "1")
     
